@@ -1,0 +1,1 @@
+I'm learning this as I address the issue of routing audio through a Sony projector.
